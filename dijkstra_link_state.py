@@ -52,13 +52,13 @@ def get_path(previous, destination):
 # Network topology represented by an adjacency matrix.
 # 0 means there is no direct link between two different nodes.
 graph = [
-    [0, 4, 0, 0, 0, 0, 0],
-    [4, 0, 8, 0, 0, 0, 0],
-    [0, 8, 0, 7, 0, 4, 0],
-    [0, 0, 7, 0, 9, 14, 0],
+    [0, 7, 0, 0, 0, 0, 0],
+    [9, 0, 3, 0, 0, 0, 0],
+    [0, 2, 0, 7, 0, 1, 0],
+    [0, 0, 7, 0, 9, 17, 0],
     [0, 0, 0, 9, 0, 10, 0],
     [0, 0, 4, 14, 10, 0, 2],
-    [0, 0, 0, 0, 0, 2, 0]
+    [0, 0, 9, 0, 0, 2, 0]
 ]
 
 nodes = ["A", "B", "C", "D", "E", "F", "G"]
